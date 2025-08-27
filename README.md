@@ -1,8 +1,4 @@
-# PolyglotPath
-
-Structure of the project
-
-/project-root
+```/project-root
 │
 ├── index.php                  # Entry point (routes requests)
 ├── .env                       # Config: DB creds, OpenAI API key
@@ -48,4 +44,4 @@ Structure of the project
 │
 └── storage/
     ├── logs/                   # Error & API logs
-    └── cache/                  # Cached prompts/results
+    └── cache/                  # Cached prompts/results```
